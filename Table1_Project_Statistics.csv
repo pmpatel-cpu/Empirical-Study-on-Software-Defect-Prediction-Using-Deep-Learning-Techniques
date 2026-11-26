@@ -1,0 +1,12 @@
+Project,Version,Classes,Defective (%)
+Ant,1.7,745,24.8
+Camel,1.6,965,20.7
+Ivy,2.0,352,13.6
+jEdit,4.3,492,16.9
+Lucene,2.4,442,43.7
+POI,3.0,442,44.8
+Synapse,1.2,256,35.2
+Velocity,1.6,229,38.0
+Xalan,2.7,885,45.2
+Xerces,1.4,588,17.9
+Total,,5396,29.4

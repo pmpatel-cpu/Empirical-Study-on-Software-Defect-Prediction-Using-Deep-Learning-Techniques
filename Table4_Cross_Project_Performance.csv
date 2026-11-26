@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,AUC,MCC
+Logistic Regression,0.817,0.762,0.653,0.660,0.902,0.583
+Random Forest,0.809,0.751,0.641,0.646,0.893,0.566
+DNN-3 (α=1.0),0.804,0.748,0.643,0.637,0.899,0.561

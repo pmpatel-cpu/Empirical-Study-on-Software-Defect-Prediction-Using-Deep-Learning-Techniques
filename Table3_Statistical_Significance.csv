@@ -1,0 +1,6 @@
+Comparison,Delta_AUC,AUC_p_ttest,F1_p_ttest,Wilcoxon_AUC
+DNN-3 vs. Logistic Regression,-0.002,0.0005,0.23 (n.s.),≤ 0.0003
+DNN-3 vs. Random Forest,+0.009,< 0.001,< 0.001,< 0.001
+DNN-3 vs. Gradient Boosting,+0.006,< 0.001,< 0.001,< 0.001
+DNN-3 vs. SVM (RBF),+0.038,< 0.001,< 0.001,< 0.001
+DNN-3 vs. DNN-1,+0.002,0.12 (n.s.),0.27 (n.s.),0.15 (n.s.)
